@@ -1,3 +1,3 @@
 Welcome to the RimScape wiki!
 
-Development Goals
+[Development Goals](https://github.com/RimScape/RimScape/wiki/Development-Goals)
